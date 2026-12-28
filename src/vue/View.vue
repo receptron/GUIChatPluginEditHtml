@@ -15,7 +15,7 @@
       </div>
 
       <!-- iframe for rendering HTML -->
-      <iframe :srcdoc="selectedResult.data.html" class="flex-1 w-full border-0" sandbox="allow-scripts allow-same-origin" @load="onIframeLoad"></iframe>
+      <iframe :srcdoc="selectedResult.data.html" class="flex-1 w-full border-0" sandbox="allow-scripts" @load="onIframeLoad"></iframe>
     </template>
   </div>
 </template>
