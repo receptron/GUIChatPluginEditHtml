@@ -16,6 +16,9 @@ https://github.com/receptron/GUIChatPluginTemplate/blob/main/CLAUDE.md
 - Live preview
 - Integration with HTML generation workflow
 
+### Page Isolation
+- The page runs in an iframe without `allow-same-origin`, so its scripts cannot reach the host application. `localStorage` and cookies are not available to the page
+
 ### Dependencies
 - `gui-chat-protocol`: Core protocol for GUI Chat plugins
 
